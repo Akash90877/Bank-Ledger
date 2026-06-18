@@ -1,5 +1,4 @@
 package org.bank;
-
 public class Customer {
     private int customerId;
     private String name;
@@ -7,7 +6,6 @@ public class Customer {
     private int pincode;
     private String phoneNo;
     private double Balance;
-
     public Customer(int customerId, String name, String address,
                     int pincode, String phoneNo, double Balance) {
         this.customerId = customerId;
@@ -17,7 +15,6 @@ public class Customer {
         this.phoneNo = phoneNo;
         this.Balance = Balance;
     }
-
     public int getCustomerId() { return customerId; }
     public String getName() { return name; }
     public String getAddress() { return address; }

@@ -1,11 +1,9 @@
 package org.bank;
-
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.sql.Statement;
-
 public class CustomerDAO {
     public void insert(Customer c) throws SQLException {
         String sql = "INSERT INTO customer_details" +
@@ -71,7 +69,7 @@ public class CustomerDAO {
     }
 }
 public void withdraw(int id, double amount) throws SQLException {
-    String checkSql = "SELECT Initial_deposit FROM customer_details WHERE customer_id=?";
+    String checkSql = "SELECT Balance FROM customer_details WHERE customer_id=?";
     String updateSql = "UPDATE customer_details SET Balance=? WHERE customer_id=?";
     try (Connection con = DBConnection.getConnection();
          PreparedStatement check = con.prepareStatement(checkSql)) {
